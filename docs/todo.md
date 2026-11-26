@@ -1,0 +1,3 @@
+- Understand SPSC, implement in C#
+- Linux Audio Structure
+- Sinwave Generator
