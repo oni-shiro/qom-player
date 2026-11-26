@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Qom.RingBuffer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f22c0080016d5430b0dade84dfae8fc2c599f0ba")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+73bc6a5858489a49712e3982e9a8ccff19b18a14")]
 [assembly: System.Reflection.AssemblyProductAttribute("Qom.RingBuffer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Qom.RingBuffer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
